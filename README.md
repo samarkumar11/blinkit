@@ -29,12 +29,6 @@ Filters / Slicers
 -  **Tier-wise Location Analysis** – Tier 1, 2, 3 breakdown with sales and visibility
 
 
-
- Dashboard Screenshot
-
-![Blinkit Power BI Dashboard]([./blinkit_dash.png](https://github.com/samarkumar11/blinkit/blob/main/blinkit_dash.png))
-
-
 Key Insights
 
 - **Supermarket Type 1** outlets account for the highest sales and item count.
